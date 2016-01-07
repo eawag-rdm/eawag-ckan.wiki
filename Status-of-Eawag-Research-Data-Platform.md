@@ -1,0 +1,31 @@
+## CKAN-Installation
+
+**This section refers to an EAWAG-internal CKAN-installation that can't be reached from outside the EAWAG network. If that is an issue for you, you are probably not in the target-audience for this Wiki.**
+
+### News
++ The [server](http://eaw-ckan-dev1.eawag.wroot.emp-eaw.ch) has been updated to the latest CKAN release (v2.5.1).
++ The current state of extension development is installed.
++ Some beautification has been performed.
++ Contrary to the previous announcement, old "play"-data is still there. This gives you a chance to play around with the UI. Your old accounts should still work. Please go wild and don't hesitate to screw up datasets -- the database will be completely reset anyway in the near future.
+
+## Issues that are currently being worked on
+
+1. The maps only work when the full domainname (including `.eawag.wroot.emp-eaw.ch`) is used. Fix with an Apache rewrite-url rule.
+2. At certain zoom-levels the white background of the swisstopo-tiles shows at the border of Switzerland. Fix by setting the white background to transparent (how?) or by adding a control to switch layers off and on.
+3. The validation of time/time-range search- and input-fields doesn't fire an error-notification.
+4. There is a irritating FOUC (flicker on unstyled content) for the dataset-search page.
+5. The dataset-input page needs to be updated:
+    + multi-valued "Systems" field.
+    + SOLR DateRange-field compatible "Timerange"-field (as for dataset-search) but multi-valued.
+    + "Spatial" field (multi-valued).
+    + Implement remaining meta-data entries according to EAWAG metadata-scheme draft (see 6.)
+6. Write EAWAG metadata-scheme draft.
+7. Rename: "Dataset(s) -> "Package(s)"
+8. Rename: "Tags" (free tags) -> "Keywords"
+9. Fix organization structure
+10. Fix behaviour of ckanext-hierarchy. Alternatively I am thinking about ditching the Hierarchy for now and go with one flat list of organizations.
+11. Install ldap-extensions
+12. Fix the Front-page About-text, etc.
+
+
+
