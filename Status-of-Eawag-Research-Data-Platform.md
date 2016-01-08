@@ -13,7 +13,7 @@
 1. The maps only work when the full domainname (including `.eawag.wroot.emp-eaw.ch`) is used. Fix with an Apache rewrite-url rule.
 2. At certain zoom-levels the white background of the swisstopo-tiles shows at the border of Switzerland. Fix by setting the white background to transparent (how?) or by adding a control to switch layers off and on.
 3. The validation of time/time-range search- and input-fields doesn't fire an error-notification.
-4. There is a irritating FOUC (flicker on unstyled content) for the dataset-search page.
+4. <s>There is a irritating FOUC (flicker on unstyled content) for the dataset-search page.</s> **GOOD ENOUGH NOW**
 5. The dataset-input page needs to be updated:
     + multi-valued "Systems" field.
     + SOLR DateRange-field compatible "Timerange"-field (as for dataset-search) but multi-valued.
