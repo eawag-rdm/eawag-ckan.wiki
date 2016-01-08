@@ -26,6 +26,8 @@
 10. Fix behaviour of ckanext-hierarchy. Alternatively I am thinking about ditching the Hierarchy for now and go with one flat list of organizations.
 11. Install ldap-extensions
 12. Fix the Front-page About-text, etc.
+13. Selecting Variable "ALK" also yields "K".
+14. Advance search doesn't work with standard Lucene query language (wildcards, whitespace in expression).
 
 
 
