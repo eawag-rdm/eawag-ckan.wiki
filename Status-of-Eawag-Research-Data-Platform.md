@@ -20,7 +20,7 @@
     + "Spatial" field (multi-valued).
     + Implement remaining meta-data entries according to EAWAG metadata-scheme draft (see 6.)
 6. Write EAWAG metadata-scheme draft.
-7. Rename: "Dataset(s) -> "Package(s)"
+7. <s>Rename: "Dataset(s) -> "Package(s)"</s>
 8. Rename: "Tags" (free tags) -> "Keywords"
 9. Fix organization structure
 10. Fix behaviour of ckanext-hierarchy. Alternatively I am thinking about ditching the Hierarchy for now and go with one flat list of organizations.
