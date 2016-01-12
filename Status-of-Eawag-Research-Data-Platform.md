@@ -29,6 +29,7 @@
 13. Selecting Variable "ALK" also yields "K".
 14. Advance search doesn't work with standard Lucene query language (wildcards, whitespace in expression).
 15. Clone the VM to Server in the DMZ for external access to selected datasets.
+16. Integrate ckanext-datapackager
 
 
 
