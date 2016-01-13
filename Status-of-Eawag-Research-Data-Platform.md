@@ -30,6 +30,7 @@
 14. Advance search doesn't work with standard Lucene query language (wildcards, whitespace in expression).
 15. Integrate ckanext-datapackager
 16. Limit access to SOLR webinterface
+17. Rename "Groups" -> "Projects"
 
 
 
