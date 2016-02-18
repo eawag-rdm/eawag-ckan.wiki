@@ -33,7 +33,8 @@
 17. Rename "Groups" -> "Projects"
 18. Make DateRange field multi-valued.
 19. Auto-fill <i>curator</i> and <i>usage_contact</i> from <i>first author</i> 
-
+20. Add dat-picker for <i>time-range</i>
+21. Add prominet usage notes
 
 
 
