@@ -35,6 +35,7 @@
 19. Auto-fill <i>curator</i> and <i>usage_contact</i> from <i>first author</i> 
 20. Add dat-picker for <i>time-range</i>
 21. Add prominet usage notes
+22. Give proper feedback when not at least one resource has been added to new dataset
 
 
 
