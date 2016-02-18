@@ -36,7 +36,7 @@
 20. Add dat-picker for <i>time-range</i>
 21. Add prominet usage notes
 22. Give proper feedback when not at least one resource has been added to new dataset
-
+23. Add SwissTopo Layer to **resource** - maps.
 
 
 
