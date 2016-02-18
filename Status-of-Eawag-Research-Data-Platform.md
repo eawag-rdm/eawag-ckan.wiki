@@ -33,10 +33,10 @@
 17. Rename "Groups" -> "Projects"
 18. Make DateRange field multi-valued.
 19. Auto-fill <i>curator</i> and <i>usage_contact</i> from <i>first author</i> 
-20. Add dat-picker for <i>time-range</i>
-21. Add prominet usage notes
-22. Give proper feedback when not at least one resource has been added to new dataset
-23. Add SwissTopo Layer to **resource** - maps.
+20. Add date-picker for <i>time-range</i>
+21. Add prominent usage notes
+22. Give proper feedback when not at least one resource has been added to new package
+23. Add SwissTopo layer to **resource** - maps.
 
 
 
