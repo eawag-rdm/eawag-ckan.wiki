@@ -16,21 +16,23 @@
 4. <s>There is a irritating FOUC (flicker on unstyled content) for the dataset-search page.</s> **GOOD ENOUGH NOW**
 5. The dataset-input page needs to be updated:
     + <s>multi-valued "Systems" field.</s>
-    + <s>SOLR DateRange-field compatible "Timerange"-field (as for dataset-search)</s> but multi-valued.
+    + <s>SOLR DateRange-field compatible "Timerange"-field (as for dataset-search) but multi-valued.</s>
     + <s>"Spatial" field.</s>
     + <s>Implement remaining meta-data entries according to EAWAG metadata-scheme draft (see 6.)</s>
 6. Write EAWAG metadata-scheme draft.
 7. <s>Rename: "Dataset(s) -> "Package(s)"</s>
-8. Rename: "Tags" (free tags) -> "Keywords"
+8. <s>Rename: "Tags" (free tags) -> "Keywords"</s>
 9. Fix organization structure
 10. Fix behaviour of ckanext-hierarchy. Alternatively I am thinking about ditching the Hierarchy for now and go with one flat list of organizations.
 11. Install ldap-extensions
 12. Fix the Front-page About-text, etc.
 13. <s>Selecting Variable "ALK" also yields "K".</s>
-14. Advance search doesn't work with standard Lucene query language (wildcards, whitespace in expression).
+14. <s>Advanced search doesn't work with standard Lucene query language (wildcards, whitespace in expression).</s>
 15. Integrate ckanext-datapackager
 16. Limit access to SOLR webinterface
 17. Rename "Groups" -> "Projects"
+18. Make DateRange field multi-valued.
+19. Auto-fill <i>curator</i> and <i>usage_contact</i> from <i>first author</i> 
 
 
 
