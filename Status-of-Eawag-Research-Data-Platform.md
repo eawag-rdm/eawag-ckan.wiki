@@ -15,10 +15,10 @@
 3. <s>The validation of time/time-range search- and input-fields doesn't fire an error-notification.</s>
 4. <s>There is a irritating FOUC (flicker on unstyled content) for the dataset-search page.</s> **GOOD ENOUGH NOW**
 5. The dataset-input page needs to be updated:
-    + multi-valued "Systems" field.
-    + SOLR DateRange-field compatible "Timerange"-field (as for dataset-search) but multi-valued.
-    + "Spatial" field (multi-valued).
-    + Implement remaining meta-data entries according to EAWAG metadata-scheme draft (see 6.)
+    + <s>multi-valued "Systems" field.</s>
+    + <s>SOLR DateRange-field compatible "Timerange"-field (as for dataset-search)</s> but multi-valued.
+    + <s>"Spatial" field.</s>
+    + <s>Implement remaining meta-data entries according to EAWAG metadata-scheme draft (see 6.)</s>
 6. Write EAWAG metadata-scheme draft.
 7. <s>Rename: "Dataset(s) -> "Package(s)"</s>
 8. Rename: "Tags" (free tags) -> "Keywords"
