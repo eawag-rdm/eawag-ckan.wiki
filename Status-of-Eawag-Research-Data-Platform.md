@@ -15,7 +15,7 @@
 2. At certain zoom-levels the white background of the swisstopo-tiles shows at the border of Switzerland. Fix by setting the white background to transparent (how?) or by adding a control to switch layers off and on.
 3. <s>The validation of time/time-range search- and input-fields doesn't fire an error-notification.</s>
 4. <s>There is a irritating FOUC (flicker on unstyled content) for the dataset-search page.</s> **GOOD ENOUGH NOW**
-5. The dataset-input page needs to be updated:
+5. <s>The dataset-input page needs to be updated:</s>
     + <s>multi-valued "Systems" field.</s>
     + <s>SOLR DateRange-field compatible "Timerange"-field (as for dataset-search) but multi-valued.</s>
     + <s>"Spatial" field.</s>
@@ -23,7 +23,7 @@
 6. Write EAWAG metadata-scheme draft.
 7. <s>Rename: "Dataset(s) -> "Package(s)"</s>
 8. <s>Rename: "Tags" (free tags) -> "Keywords"</s>
-9. Fix organization structure
+9. <s>Fix organization structure</s>
 10. Fix behaviour of ckanext-hierarchy. Alternatively I am thinking about ditching the Hierarchy for now and go with one flat list of organizations.
 11. Install ldap-extensions
 12. Fix the Front-page About-text: What is this? Whom to contact? (me, Orga - Data Managers, Link to user-guide, Rights-statement in bold, link to project homepage, links to data management resources
