@@ -6,7 +6,8 @@
 + The [server](http://eaw-ckan-dev1.eawag.wroot.emp-eaw.ch) has been updated to the latest CKAN release (v2.5.1).
 + The current state of extension development is installed.
 + Some beautification has been performed.
-+ Contrary to the previous announcement, old "play"-data is still there. This gives you a chance to play around with the UI. Your old accounts should still work. Please go wild and don't hesitate to screw up datasets -- the database will be completely reset anyway in the near future.
++ <s>Contrary to the previous announcement, old "play"-data is still there. This gives you a chance to play around with the UI. Your old accounts should still work. Please go wild and don't hesitate to screw up datasets -- the database will be completely reset anyway in the near future.</s>
++ Database has been reset. Testing should happen under organization "TEST".
 
 ## Issues that are currently being worked on
 
@@ -25,7 +26,7 @@
 9. Fix organization structure
 10. Fix behaviour of ckanext-hierarchy. Alternatively I am thinking about ditching the Hierarchy for now and go with one flat list of organizations.
 11. Install ldap-extensions
-12. Fix the Front-page About-text, etc.
+12. Fix the Front-page About-text: What is this? Whom to contact? (me, Orga - Data Managers, Link to user-guide, Rights-statement in bold, link to project homepage, links to data management resources
 13. <s>Selecting Variable "ALK" also yields "K".</s>
 14. <s>Advanced search doesn't work with standard Lucene query language (wildcards, whitespace in expression).</s>
 15. Integrate ckanext-datapackager
@@ -37,6 +38,8 @@
 21. Add prominent usage notes
 22. Give proper feedback when not at least one resource has been added to new package
 23. Add SwissTopo layer to **resource** - maps.
+24. Make datapusher work
+25. Upload nice example datasets (NADUF, piezometer, Aquacross)
 
 
 
