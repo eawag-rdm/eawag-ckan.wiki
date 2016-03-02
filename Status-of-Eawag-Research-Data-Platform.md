@@ -42,7 +42,7 @@ Fixed using Redirect directive:
     > find workaround for march 17./21.
 
 16. Limit access to SOLR webinterface
-17. Rename "Groups" -> "Projects"
+17. <s>Rename "Groups" -> "Projects"</s>
 18. Make DateRange field multi-valued.
 19. Auto-fill <i>curator</i> and <i>usage_contact</i> from <i>first author</i> 
 20. Add date-picker for <i>time-range</i>
