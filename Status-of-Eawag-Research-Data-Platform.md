@@ -3,14 +3,7 @@
 **This section refers to an EAWAG-internal CKAN-installation that can't be reached from outside the EAWAG network. If that is an issue for you, you are probably not in the target-audience for this Wiki.**
 
 ### News
-+ <s>The [server](http://eaw-ckan-dev1.eawag.wroot.emp-eaw.ch) has been updated to the latest CKAN release (v2.5.1).</s>
-
-Fixed using Redirect directive:
-> <VirtualHost 127.0.0.1:8080>
->     ServerName eaw-ckan-dev1
->     Redirect 301 "/" "http://eaw-ckan-dev1.eawag.wroot.emp-eaw.ch/"
-> </VirtualHost>
-
++ The [server](http://eaw-ckan-dev1.eawag.wroot.emp-eaw.ch) has been updated to the latest CKAN release (v2.5.1).
 + The current state of extension development is installed.
 + Some beautification has been performed.
 + <s>Contrary to the previous announcement, old "play"-data is still there. This gives you a chance to play around with the UI. Your old accounts should still work. Please go wild and don't hesitate to screw up datasets -- the database will be completely reset anyway in the near future.</s>
@@ -18,7 +11,14 @@ Fixed using Redirect directive:
 
 ## Issues that are currently being worked on
 
-1. The maps only work when the full domainname (including `.eawag.wroot.emp-eaw.ch`) is used. Fix with an Apache rewrite-url rule.
+1. <s>The maps only work when the full domainname (including `.eawag.wroot.emp-eaw.ch`) is used. Fix with an Apache rewrite-url rule.</s>    
+
+    Fixed using Redirect directive:
+> <VirtualHost 127.0.0.1:8080>
+>     ServerName eaw-ckan-dev1
+>     Redirect 301 "/" "http://eaw-ckan-dev1.eawag.wroot.emp-eaw.ch/"
+> </VirtualHost>
+
 2. At certain zoom-levels the white background of the swisstopo-tiles shows at the border of Switzerland. Fix by setting the white background to transparent (how?) or by adding a control to switch layers off and on.
 3. <s>The validation of time/time-range search- and input-fields doesn't fire an error-notification.</s>
 4. <s>There is a irritating FOUC (flicker on unstyled content) for the dataset-search page.</s> **GOOD ENOUGH NOW**
