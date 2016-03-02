@@ -36,9 +36,11 @@ Fixed using Redirect directive:
 12. Fix the Front-page About-text: What is this? Whom to contact? (me, Orga - Data Managers, Link to user-guide, Rights-statement in bold, link to project homepage, links to data management resources
 13. <s>Selecting Variable "ALK" also yields "K".</s>
 14. <s>Advanced search doesn't work with standard Lucene query language (wildcards, whitespace in expression).</s>
-15. Integrate ckanext-datapackager    
+15. Integrate ckanext-datapackager
+   
     > ckanext-datapackager does not work as expected.
     > find workaround for march 17./21.
+
 16. Limit access to SOLR webinterface
 17. Rename "Groups" -> "Projects"
 18. Make DateRange field multi-valued.
