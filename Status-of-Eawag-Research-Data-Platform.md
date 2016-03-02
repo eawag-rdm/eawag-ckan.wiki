@@ -47,6 +47,8 @@ Fixed using Redirect directive:
 23. Add SwissTopo layer to **resource** - maps.
 24. Make datapusher work
 25. Upload nice example datasets (NADUF, piezometer, Aquacross)
+26. <s>Remove social-media links</s>
+
 
 
 
