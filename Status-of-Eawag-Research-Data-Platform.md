@@ -37,6 +37,8 @@ Fixed using Redirect directive:
 13. <s>Selecting Variable "ALK" also yields "K".</s>
 14. <s>Advanced search doesn't work with standard Lucene query language (wildcards, whitespace in expression).</s>
 15. Integrate ckanext-datapackager
+> ckanext-datapackager does not work as expected.
+> find workaround for march 17./21.
 16. Limit access to SOLR webinterface
 17. Rename "Groups" -> "Projects"
 18. Make DateRange field multi-valued.
