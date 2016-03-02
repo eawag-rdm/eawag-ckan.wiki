@@ -49,7 +49,10 @@ Fixed using Redirect directive:
 21. Add prominent usage notes
 22. Give proper feedback when not at least one resource has been added to new package
 23. Add SwissTopo layer to **resource** - maps.
-24. Make datapusher work
+24. <s>Make datapusher work</s>
+> Removed datapusher support for spreadsheet-files.<br />
+> Removed auto-view to get rid of DataProxy mess.
+
 25. Upload nice example datasets (NADUF, piezometer, Aquacross)
 26. <s>Remove social-media links</s>
 
