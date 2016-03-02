@@ -12,7 +12,8 @@
 ## Issues that are currently being worked on
 
 1. <s>The maps only work when the full domainname (including `.eawag.wroot.emp-eaw.ch`) is used. Fix with an Apache rewrite-url rule.</s>    
-    Fixed using Redirect directive:
+Fixed using Redirect directive:
+
         <VirtualHost 127.0.0.1:8080>
         ServerName eaw-ckan-dev1
         Redirect 301 "/" "http://eaw-ckan-dev1.eawag.wroot.emp-eaw.ch/"
