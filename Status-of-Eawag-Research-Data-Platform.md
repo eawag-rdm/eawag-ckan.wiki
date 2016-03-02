@@ -12,12 +12,11 @@
 ## Issues that are currently being worked on
 
 1. <s>The maps only work when the full domainname (including `.eawag.wroot.emp-eaw.ch`) is used. Fix with an Apache rewrite-url rule.</s>    
-
     Fixed using Redirect directive:
-> <VirtualHost 127.0.0.1:8080>
->     ServerName eaw-ckan-dev1
->     Redirect 301 "/" "http://eaw-ckan-dev1.eawag.wroot.emp-eaw.ch/"
-> </VirtualHost>
+        <VirtualHost 127.0.0.1:8080>
+        ServerName eaw-ckan-dev1
+        Redirect 301 "/" "http://eaw-ckan-dev1.eawag.wroot.emp-eaw.ch/"
+        </VirtualHost>
 
 2. At certain zoom-levels the white background of the swisstopo-tiles shows at the border of Switzerland. Fix by setting the white background to transparent (how?) or by adding a control to switch layers off and on.
 3. <s>The validation of time/time-range search- and input-fields doesn't fire an error-notification.</s>
